@@ -15,13 +15,13 @@ _After that you need to run tests_ :
 1. Open terminal
 2. Open project directory
 3. Input one of the following commands : 
-* `mvn clean test` - this command will start all tests
-* `mvn -T 4 clean test -Dgroups=io.swagger.petstore.category.NegativeCategory` - this command will start only Negative tests and skip failure tests
-* `mvn -T 4 clean test -Dgroups=io.swagger.petstore.category.FullScopeCategory` - this command will start all tests and skip failure tests
-* `mvn -T 4 clean test -Dgroups=io.swagger.petstore.category.OrderTestsCategory` - this command will start only tests for Order and skip failure tests
-* `mvn -T 4 clean test -Dgroups=io.swagger.petstore.category.PetTestsCategory` - this command will start only tests for Pet and skip failure tests
-* `mvn -T 4 clean test -Dgroups=io.swagger.petstore.category.PositiveCategory`- this command will start only Positive tests and skip failure tests 
-* `mvn -T 4 clean test -Dgroups=io.swagger.petstore.category.UserTestsCategory` - this command will start only tests for User and skip failure tests
+* `mvn clean test` - this command will run all tests
+* `mvn -T 4 clean test -Dgroups=io.swagger.petstore.category.NegativeCategory` - this command will run only Negative tests
+* `mvn -T 4 clean test -Dgroups=io.swagger.petstore.category.FullScopeCategory` - this command will run all tests
+* `mvn -T 4 clean test -Dgroups=io.swagger.petstore.category.OrderTestsCategory` - this command will run only tests for Order
+* `mvn -T 4 clean test -Dgroups=io.swagger.petstore.category.PetTestsCategory` - this command will run only tests for Pet
+* `mvn -T 4 clean test -Dgroups=io.swagger.petstore.category.PositiveCategory`- this command will run only Positive tests 
+* `mvn -T 4 clean test -Dgroups=io.swagger.petstore.category.UserTestsCategory` - this command will run only tests for User
 
 _After that you need to run allure_ :
 1. When the tests are over, you have to see new folder
