@@ -16,7 +16,7 @@ _After that you need to run tests_ :
 2. Open project directory
 3. Input one of the following commands : 
 * `mvn test` - this command will start all tests
-* `mvn -T 4 clean test -Dmaven.test.failure.ignore=true -Dgroups=io.swagger.petstore.category.NegativeCategory
+* `mvn -T 4 clean test -Dgroups=io.swagger.petstore.category.NegativeCategory
 ` - this command will start only Negative tests and skip failure tests
 * `mvn -T 4 clean test -Dmaven.test.failure.ignore=true -Dgroups=io.swagger.petstore.category.FullScopeCategory
 ` - this command will start all tests and skip failure tests
