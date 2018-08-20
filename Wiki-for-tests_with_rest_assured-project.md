@@ -25,6 +25,7 @@ _After that you need to run tests_ :
 
 _After that you need to run allure_ :
 1. When the tests are over, you have to see new folder
+![Allure-results folder](https://user-images.githubusercontent.com/35941277/44354665-d4566100-a480-11e8-81ed-b763e931efbe.png)
 2. You need to copy path this folder
 3. Input command and your folder's path
 4. Allure report have to opened 
