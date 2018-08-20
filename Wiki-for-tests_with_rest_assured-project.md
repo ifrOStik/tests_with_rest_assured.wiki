@@ -27,4 +27,4 @@ _After that you need to run allure_ :
 1. When the tests are over, you have to see new folder
 2. You need to copy path this folder
 3. Input command and your folder's path
-4. Allure report have to open 
+4. Allure report have to opened 
