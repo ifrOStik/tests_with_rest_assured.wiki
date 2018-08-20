@@ -24,13 +24,13 @@ _After that you need to run tests_ :
 * `mvn -T 4 clean test -Dgroups=io.swagger.petstore.category.UserTestsCategory` - this command will run only tests for User
 
 _After that you need to run allure_ :
-1. When the tests are over, you have to see new folder "allure-results"
+**1. When the tests are over, you have to see new folder "allure-results"**
 ![Allure-results folder](https://user-images.githubusercontent.com/35941277/44354665-d4566100-a480-11e8-81ed-b763e931efbe.png)
-2. You need to copy path "allure-results" folder
+**2. You need to copy path "allure-results" folder**
 ![](https://user-images.githubusercontent.com/35941277/44354802-2d25f980-a481-11e8-8270-c9a55a4fc05c.png)
-3. Input command and your folder's path
+3. **Input command `allure serve /{your path}/allure-results/` and your folder's path**
 ![](https://user-images.githubusercontent.com/35941277/44354845-4a5ac800-a481-11e8-8090-f615920d17b2.png)
-4. Allure report have to opened
+4. **Allure report have to opened**
 ![Allure report 1](https://user-images.githubusercontent.com/35941277/44354863-5777b700-a481-11e8-9822-ee5a452990ae.png)
 
 ![Allure report 2](https://user-images.githubusercontent.com/35941277/44354864-58a8e400-a481-11e8-8b5c-79d0621e5a57.png)
