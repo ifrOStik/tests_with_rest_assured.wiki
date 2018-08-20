@@ -22,3 +22,5 @@ _After that you need to run tests_ :
 * `mvn -T 4 clean test -Dgroups=io.swagger.petstore.category.PetTestsCategory` - this command will start only tests for Pet and skip failure tests
 * `mvn -T 4 clean test -Dgroups=io.swagger.petstore.category.PositiveCategory`- this command will start only Positive tests and skip failure tests 
 * `mvn -T 4 clean test -Dgroups=io.swagger.petstore.category.UserTestsCategory` - this command will start only tests for User and skip failure tests
+
+_After that you need to run allure_ :
