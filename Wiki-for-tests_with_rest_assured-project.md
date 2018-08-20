@@ -1,15 +1,15 @@
 ## It is tests for project http://petstore.swagger.io/#/
 
 _What i used :_ 
-* RestAssured - is a Java DSL for simplifying testing of REST based services built on top of HTTP Builder. It supports POST, GET, PUT, DELETE, OPTIONS, PATCH and HEAD requests and can be used to validate and verify the response of these requests.
-* RoboPojo Extension - extension for generating objects from Json
-* AssertJ - provides a rich set of assertions, truly helpful error messages, improves test code readability and is designed to be super easy to use within your favorite IDE.
-* Allure - is a flexible lightweight multi-language test report tool that not only shows a very concise representation of what have been tested in a neat web report form, but allows everyone participating in the development process to extract maximum of useful information from everyday execution of tests.
+* **RestAssured** - is a Java DSL for simplifying testing of REST based services built on top of HTTP Builder. It supports POST, GET, PUT, DELETE, OPTIONS, PATCH and HEAD requests and can be used to validate and verify the response of these requests.
+* **RoboPojo Extension** - extension for generating objects from Json
+* **AssertJ** - provides a rich set of assertions, truly helpful error messages, improves test code readability and is designed to be super easy to use within your favorite IDE.
+* **Allure** - is a flexible lightweight multi-language test report tool that not only shows a very concise representation of what have been tested in a neat web report form, but allows everyone participating in the development process to extract maximum of useful information from everyday execution of tests.
 
 _To run the tests and see the report you need to install :_
-* Java 
-* Maven
-* Allure - https://docs.qameta.io/allure/latest/#_get_started
+* **Java** 
+* **Maven**
+* **Allure** - https://docs.qameta.io/allure/latest/#_get_started
 
 _After that you need to run tests_ : 
 1. Open terminal
