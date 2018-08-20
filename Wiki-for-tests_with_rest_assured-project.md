@@ -1,0 +1,23 @@
+## It is tests for project http://petstore.swagger.io/#/
+
+Here i used : 
+* RestAssured - is a Java DSL for simplifying testing of REST based services built on top of HTTP Builder. It supports POST, GET, PUT, DELETE, OPTIONS, PATCH and HEAD requests and can be used to validate and verify the response of these requests.
+* RoboPojo Extension - extension for generating objects from Json
+* AssertJ - provides a rich set of assertions, truly helpful error messages, improves test code readability and is designed to be super easy to use within your favorite IDE.
+* Allure - is a flexible lightweight multi-language test report tool that not only shows a very concise representation of what have been tested in a neat web report form, but allows everyone participating in the development process to extract maximum of useful information from everyday execution of tests.
+
+To run the tests and see the report you need to install :
+* Java 
+* Maven
+* Allure - https://docs.qameta.io/allure/latest/#_get_started
+
+After that you need to open project and input command : 
+* `mvn test` - this command will start all tests
+* `mvn -T 4 clean test -Dmaven.test.failure.ignore=true -Dgroups=io.swagger.petstore.category.NegativeCategory
+` - this command will start only Negative tests and skip failure tests
+* `mvn -T 4 clean test -Dmaven.test.failure.ignore=true -Dgroups=io.swagger.petstore.category.FullScopeCategory
+` - this command will start all tests and skip failure tests
+* `mvn -T 4 clean test -Dmaven.test.failure.ignore=true -Dgroups=io.swagger.petstore.category.OrderTestsCategory` - this command will start only tests for Order and skip failure tests
+* `mvn -T 4 clean test -Dmaven.test.failure.ignore=true -Dgroups=io.swagger.petstore.category.PetTestsCategory` - this command will start only tests for Pet and skip failure tests
+* `mvn -T 4 clean test -Dmaven.test.failure.ignore=true -Dgroups=io.swagger.petstore.category.PositiveCategory`- this command will start only Positive tests and skip failure tests 
+* `mvn -T 4 clean test -Dmaven.test.failure.ignore=true -Dgroups=io.swagger.petstore.category.UserTestsCategory` - this command will start only tests for User and skip failure tests
