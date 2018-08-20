@@ -24,3 +24,4 @@ _After that you need to run tests_ :
 * `mvn -T 4 clean test -Dgroups=io.swagger.petstore.category.UserTestsCategory` - this command will start only tests for User and skip failure tests
 
 _After that you need to run allure_ :
+1. When the tests are over, you have to see new folder
