@@ -33,7 +33,7 @@ _After that you need to run allure_ :
 
 ![](https://user-images.githubusercontent.com/35941277/44354802-2d25f980-a481-11e8-8270-c9a55a4fc05c.png)
 
-3. **Input command `allure serve /{your path}/allure-results/`**
+3. **Input command `allure serve` if this command will not work please to try, Input command `allure serve /{your path}/allure-results/`**
 
 ![](https://user-images.githubusercontent.com/35941277/44354845-4a5ac800-a481-11e8-8090-f615920d17b2.png)
 
